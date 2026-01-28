@@ -19,7 +19,7 @@ MK_LBUTTON = 0x0001
 class TriggerConfig:
     """触发机器人配置"""
     # 模型配置
-    MODEL_PATH = "yolov8s.onnx"
+    MODEL_PATH = "yolov8s.onnx" #把自己训练的模型直接放进来就好
     CONFIDENCE_THRESHOLD = 0.4
     
     # 屏幕捕获
