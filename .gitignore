@@ -1,0 +1,59 @@
+# === 编译产物 / Build artifacts ===
+build/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# === CMake 生成文件 ===
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+
+# === Python 缓存 ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# === 模型文件 (大文件) ===
+# ONNX 模型
+*.onnx
+# TensorRT 引擎
+*.engine
+
+# === 图片/可视化输出 ===
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.webp
+
+# === 压缩包 ===
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# === IDE / 编辑器 ===
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sdf
+*.user
+*.userosscache
+*.sln.docstates
+
+# === 系统文件 ===
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
